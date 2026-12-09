@@ -1,0 +1,1036 @@
+{
+  "rule": {
+    "accuracy": 1.0,
+    "labels": [
+      "driver_points",
+      "driver_podiums",
+      "circuit_wins",
+      "constructor_reliability",
+      "head_to_head",
+      "race_podium",
+      "circuit_location",
+      "pole_positions",
+      "fastest_pit",
+      "season_leader",
+      "prediction",
+      "out_of_scope",
+      "clarify"
+    ],
+    "confusion_matrix": [
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "items": [
+      {
+        "question": "How many points did Hamilton earn in 2021?",
+        "gold": "driver_points",
+        "predicted": "driver_points"
+      },
+      {
+        "question": "Leclerc points in 2022",
+        "gold": "driver_points",
+        "predicted": "driver_points"
+      },
+      {
+        "question": "What was Norris\u2019s score in 2023?",
+        "gold": "driver_points",
+        "predicted": "driver_points"
+      },
+      {
+        "question": "Alonso total points between 2010 and 2012",
+        "gold": "driver_points",
+        "predicted": "driver_points"
+      },
+      {
+        "question": "How many points did Vettel score in 2015?",
+        "gold": "driver_points",
+        "predicted": "driver_points"
+      },
+      {
+        "question": "How many podiums did Leclerc get in 2022?",
+        "gold": "driver_podiums",
+        "predicted": "driver_podiums"
+      },
+      {
+        "question": "Count Alonso\u2019s top three results in 2012",
+        "gold": "driver_podiums",
+        "predicted": "driver_podiums"
+      },
+      {
+        "question": "Norris top 3 finishes in 2023",
+        "gold": "driver_podiums",
+        "predicted": "driver_podiums"
+      },
+      {
+        "question": "How often did Verstappen reach the podium in 2021?",
+        "gold": "driver_podiums",
+        "predicted": "driver_podiums"
+      },
+      {
+        "question": "Podium count for Vettel in 2010",
+        "gold": "driver_podiums",
+        "predicted": "driver_podiums"
+      },
+      {
+        "question": "Hamilton wins at Silverstone before 2020",
+        "gold": "circuit_wins",
+        "predicted": "circuit_wins"
+      },
+      {
+        "question": "How often did Senna win at Monaco before 1994?",
+        "gold": "circuit_wins",
+        "predicted": "circuit_wins"
+      },
+      {
+        "question": "Vettel victories at Monza between 2008 and 2018",
+        "gold": "circuit_wins",
+        "predicted": "circuit_wins"
+      },
+      {
+        "question": "Alonso wins at Barcelona before 2015",
+        "gold": "circuit_wins",
+        "predicted": "circuit_wins"
+      },
+      {
+        "question": "Did Schumacher win at Spa in 2004?",
+        "gold": "circuit_wins",
+        "predicted": "circuit_wins"
+      },
+      {
+        "question": "How reliable was Williams between 2014 and 2021?",
+        "gold": "constructor_reliability",
+        "predicted": "constructor_reliability"
+      },
+      {
+        "question": "Ferrari classified finishes in 2022",
+        "gold": "constructor_reliability",
+        "predicted": "constructor_reliability"
+      },
+      {
+        "question": "McLaren finish rate in 2019",
+        "gold": "constructor_reliability",
+        "predicted": "constructor_reliability"
+      },
+      {
+        "question": "Red Bull reliability in 2010",
+        "gold": "constructor_reliability",
+        "predicted": "constructor_reliability"
+      },
+      {
+        "question": "Mercedes classified entries in 2023",
+        "gold": "constructor_reliability",
+        "predicted": "constructor_reliability"
+      },
+      {
+        "question": "Who finished ahead more often, Norris or Ricciardo at McLaren in 2021?",
+        "gold": "head_to_head",
+        "predicted": "head_to_head"
+      },
+      {
+        "question": "Hamilton versus Bottas at Mercedes in 2019",
+        "gold": "head_to_head",
+        "predicted": "head_to_head"
+      },
+      {
+        "question": "Compare Vettel and Webber at Red Bull in 2012",
+        "gold": "head_to_head",
+        "predicted": "head_to_head"
+      },
+      {
+        "question": "Alonso vs Massa at Ferrari in 2013",
+        "gold": "head_to_head",
+        "predicted": "head_to_head"
+      },
+      {
+        "question": "Teammate comparison of Leclerc and Sainz at Ferrari in 2022",
+        "gold": "head_to_head",
+        "predicted": "head_to_head"
+      },
+      {
+        "question": "Who won the 2019 German Grand Prix?",
+        "gold": "race_podium",
+        "predicted": "race_podium"
+      },
+      {
+        "question": "Winner of the 2021 British Grand Prix",
+        "gold": "race_podium",
+        "predicted": "race_podium"
+      },
+      {
+        "question": "Race podium for the 2022 Monaco Grand Prix",
+        "gold": "race_podium",
+        "predicted": "race_podium"
+      },
+      {
+        "question": "Who won the 2023 Italian Grand Prix?",
+        "gold": "race_podium",
+        "predicted": "race_podium"
+      },
+      {
+        "question": "Top three at the 2018 Australian Grand Prix",
+        "gold": "race_podium",
+        "predicted": "race_podium"
+      },
+      {
+        "question": "Where is Silverstone?",
+        "gold": "circuit_location",
+        "predicted": "circuit_location"
+      },
+      {
+        "question": "What country hosts Monza?",
+        "gold": "circuit_location",
+        "predicted": "circuit_location"
+      },
+      {
+        "question": "Which city is the circuit of Monaco in?",
+        "gold": "circuit_location",
+        "predicted": "circuit_location"
+      },
+      {
+        "question": "Location of Suzuka",
+        "gold": "circuit_location",
+        "predicted": "circuit_location"
+      },
+      {
+        "question": "Where is the Bahrain circuit located?",
+        "gold": "circuit_location",
+        "predicted": "circuit_location"
+      },
+      {
+        "question": "How many poles did Hamilton get in 2020?",
+        "gold": "pole_positions",
+        "predicted": "pole_positions"
+      },
+      {
+        "question": "Vettel pole positions in 2011",
+        "gold": "pole_positions",
+        "predicted": "pole_positions"
+      },
+      {
+        "question": "Who qualified first more often: count Alonso in 2006",
+        "gold": "pole_positions",
+        "predicted": "pole_positions"
+      },
+      {
+        "question": "Leclerc poles in 2022",
+        "gold": "pole_positions",
+        "predicted": "pole_positions"
+      },
+      {
+        "question": "Norris pole count in 2024",
+        "gold": "pole_positions",
+        "predicted": "pole_positions"
+      },
+      {
+        "question": "Quickest pit stop at the 2023 Qatar Grand Prix",
+        "gold": "fastest_pit",
+        "predicted": "fastest_pit"
+      },
+      {
+        "question": "Fastest pitstop at the 2021 British Grand Prix",
+        "gold": "fastest_pit",
+        "predicted": "fastest_pit"
+      },
+      {
+        "question": "Minimum pit lane time at the 2019 German Grand Prix",
+        "gold": "fastest_pit",
+        "predicted": "fastest_pit"
+      },
+      {
+        "question": "Who had the quickest stop at the 2022 Monaco Grand Prix?",
+        "gold": "fastest_pit",
+        "predicted": "fastest_pit"
+      },
+      {
+        "question": "Fastest pit stop at the 2023 Italian Grand Prix",
+        "gold": "fastest_pit",
+        "predicted": "fastest_pit"
+      },
+      {
+        "question": "Who had the most points in 2021?",
+        "gold": "season_leader",
+        "predicted": "season_leader"
+      },
+      {
+        "question": "Points leader in 2010",
+        "gold": "season_leader",
+        "predicted": "season_leader"
+      },
+      {
+        "question": "Who topped the points table in 2012?",
+        "gold": "season_leader",
+        "predicted": "season_leader"
+      },
+      {
+        "question": "Highest points in 2023",
+        "gold": "season_leader",
+        "predicted": "season_leader"
+      },
+      {
+        "question": "Who was the points leader in 2016?",
+        "gold": "season_leader",
+        "predicted": "season_leader"
+      },
+      {
+        "question": "Predict Norris at the 2024 Miami Grand Prix",
+        "gold": "prediction",
+        "predicted": "prediction"
+      },
+      {
+        "question": "Forecast Leclerc at the 2024 Monaco Grand Prix",
+        "gold": "prediction",
+        "predicted": "prediction"
+      },
+      {
+        "question": "Will Hamilton reach the podium at the 2024 British Grand Prix?",
+        "gold": "prediction",
+        "predicted": "prediction"
+      },
+      {
+        "question": "Podium probability for Alonso at the 2023 Bahrain Grand Prix",
+        "gold": "prediction",
+        "predicted": "prediction"
+      },
+      {
+        "question": "Chance of a podium for Verstappen at the 2024 Dutch Grand Prix",
+        "gold": "prediction",
+        "predicted": "prediction"
+      },
+      {
+        "question": "What is Hamilton\u2019s salary?",
+        "gold": "out_of_scope",
+        "predicted": "out_of_scope"
+      },
+      {
+        "question": "What is the weather tomorrow?",
+        "gold": "out_of_scope",
+        "predicted": "out_of_scope"
+      },
+      {
+        "question": "Give me a pasta recipe",
+        "gold": "out_of_scope",
+        "predicted": "out_of_scope"
+      },
+      {
+        "question": "What is the ticket price for Monaco?",
+        "gold": "out_of_scope",
+        "predicted": "out_of_scope"
+      },
+      {
+        "question": "Who won the football match?",
+        "gold": "out_of_scope",
+        "predicted": "out_of_scope"
+      }
+    ]
+  },
+  "embedding": {
+    "accuracy": 0.5,
+    "labels": [
+      "driver_points",
+      "driver_podiums",
+      "circuit_wins",
+      "constructor_reliability",
+      "head_to_head",
+      "race_podium",
+      "circuit_location",
+      "pole_positions",
+      "fastest_pit",
+      "season_leader",
+      "prediction",
+      "out_of_scope",
+      "clarify"
+    ],
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "items": [
+      {
+        "question": "How many points did Hamilton earn in 2021?",
+        "gold": "driver_points",
+        "predicted": "driver_points"
+      },
+      {
+        "question": "Leclerc points in 2022",
+        "gold": "driver_points",
+        "predicted": "clarify"
+      },
+      {
+        "question": "What was Norris\u2019s score in 2023?",
+        "gold": "driver_points",
+        "predicted": "clarify"
+      },
+      {
+        "question": "Alonso total points between 2010 and 2012",
+        "gold": "driver_points",
+        "predicted": "clarify"
+      },
+      {
+        "question": "How many points did Vettel score in 2015?",
+        "gold": "driver_points",
+        "predicted": "driver_points"
+      },
+      {
+        "question": "How many podiums did Leclerc get in 2022?",
+        "gold": "driver_podiums",
+        "predicted": "prediction"
+      },
+      {
+        "question": "Count Alonso\u2019s top three results in 2012",
+        "gold": "driver_podiums",
+        "predicted": "clarify"
+      },
+      {
+        "question": "Norris top 3 finishes in 2023",
+        "gold": "driver_podiums",
+        "predicted": "driver_podiums"
+      },
+      {
+        "question": "How often did Verstappen reach the podium in 2021?",
+        "gold": "driver_podiums",
+        "predicted": "prediction"
+      },
+      {
+        "question": "Podium count for Vettel in 2010",
+        "gold": "driver_podiums",
+        "predicted": "clarify"
+      },
+      {
+        "question": "Hamilton wins at Silverstone before 2020",
+        "gold": "circuit_wins",
+        "predicted": "prediction"
+      },
+      {
+        "question": "How often did Senna win at Monaco before 1994?",
+        "gold": "circuit_wins",
+        "predicted": "clarify"
+      },
+      {
+        "question": "Vettel victories at Monza between 2008 and 2018",
+        "gold": "circuit_wins",
+        "predicted": "clarify"
+      },
+      {
+        "question": "Alonso wins at Barcelona before 2015",
+        "gold": "circuit_wins",
+        "predicted": "clarify"
+      },
+      {
+        "question": "Did Schumacher win at Spa in 2004?",
+        "gold": "circuit_wins",
+        "predicted": "clarify"
+      },
+      {
+        "question": "How reliable was Williams between 2014 and 2021?",
+        "gold": "constructor_reliability",
+        "predicted": "clarify"
+      },
+      {
+        "question": "Ferrari classified finishes in 2022",
+        "gold": "constructor_reliability",
+        "predicted": "clarify"
+      },
+      {
+        "question": "McLaren finish rate in 2019",
+        "gold": "constructor_reliability",
+        "predicted": "clarify"
+      },
+      {
+        "question": "Red Bull reliability in 2010",
+        "gold": "constructor_reliability",
+        "predicted": "constructor_reliability"
+      },
+      {
+        "question": "Mercedes classified entries in 2023",
+        "gold": "constructor_reliability",
+        "predicted": "constructor_reliability"
+      },
+      {
+        "question": "Who finished ahead more often, Norris or Ricciardo at McLaren in 2021?",
+        "gold": "head_to_head",
+        "predicted": "prediction"
+      },
+      {
+        "question": "Hamilton versus Bottas at Mercedes in 2019",
+        "gold": "head_to_head",
+        "predicted": "prediction"
+      },
+      {
+        "question": "Compare Vettel and Webber at Red Bull in 2012",
+        "gold": "head_to_head",
+        "predicted": "clarify"
+      },
+      {
+        "question": "Alonso vs Massa at Ferrari in 2013",
+        "gold": "head_to_head",
+        "predicted": "prediction"
+      },
+      {
+        "question": "Teammate comparison of Leclerc and Sainz at Ferrari in 2022",
+        "gold": "head_to_head",
+        "predicted": "prediction"
+      },
+      {
+        "question": "Who won the 2019 German Grand Prix?",
+        "gold": "race_podium",
+        "predicted": "clarify"
+      },
+      {
+        "question": "Winner of the 2021 British Grand Prix",
+        "gold": "race_podium",
+        "predicted": "race_podium"
+      },
+      {
+        "question": "Race podium for the 2022 Monaco Grand Prix",
+        "gold": "race_podium",
+        "predicted": "race_podium"
+      },
+      {
+        "question": "Who won the 2023 Italian Grand Prix?",
+        "gold": "race_podium",
+        "predicted": "race_podium"
+      },
+      {
+        "question": "Top three at the 2018 Australian Grand Prix",
+        "gold": "race_podium",
+        "predicted": "season_leader"
+      },
+      {
+        "question": "Where is Silverstone?",
+        "gold": "circuit_location",
+        "predicted": "clarify"
+      },
+      {
+        "question": "What country hosts Monza?",
+        "gold": "circuit_location",
+        "predicted": "circuit_location"
+      },
+      {
+        "question": "Which city is the circuit of Monaco in?",
+        "gold": "circuit_location",
+        "predicted": "circuit_location"
+      },
+      {
+        "question": "Location of Suzuka",
+        "gold": "circuit_location",
+        "predicted": "clarify"
+      },
+      {
+        "question": "Where is the Bahrain circuit located?",
+        "gold": "circuit_location",
+        "predicted": "circuit_location"
+      },
+      {
+        "question": "How many poles did Hamilton get in 2020?",
+        "gold": "pole_positions",
+        "predicted": "pole_positions"
+      },
+      {
+        "question": "Vettel pole positions in 2011",
+        "gold": "pole_positions",
+        "predicted": "pole_positions"
+      },
+      {
+        "question": "Who qualified first more often: count Alonso in 2006",
+        "gold": "pole_positions",
+        "predicted": "prediction"
+      },
+      {
+        "question": "Leclerc poles in 2022",
+        "gold": "pole_positions",
+        "predicted": "pole_positions"
+      },
+      {
+        "question": "Norris pole count in 2024",
+        "gold": "pole_positions",
+        "predicted": "pole_positions"
+      },
+      {
+        "question": "Quickest pit stop at the 2023 Qatar Grand Prix",
+        "gold": "fastest_pit",
+        "predicted": "fastest_pit"
+      },
+      {
+        "question": "Fastest pitstop at the 2021 British Grand Prix",
+        "gold": "fastest_pit",
+        "predicted": "fastest_pit"
+      },
+      {
+        "question": "Minimum pit lane time at the 2019 German Grand Prix",
+        "gold": "fastest_pit",
+        "predicted": "fastest_pit"
+      },
+      {
+        "question": "Who had the quickest stop at the 2022 Monaco Grand Prix?",
+        "gold": "fastest_pit",
+        "predicted": "clarify"
+      },
+      {
+        "question": "Fastest pit stop at the 2023 Italian Grand Prix",
+        "gold": "fastest_pit",
+        "predicted": "fastest_pit"
+      },
+      {
+        "question": "Who had the most points in 2021?",
+        "gold": "season_leader",
+        "predicted": "clarify"
+      },
+      {
+        "question": "Points leader in 2010",
+        "gold": "season_leader",
+        "predicted": "season_leader"
+      },
+      {
+        "question": "Who topped the points table in 2012?",
+        "gold": "season_leader",
+        "predicted": "clarify"
+      },
+      {
+        "question": "Highest points in 2023",
+        "gold": "season_leader",
+        "predicted": "season_leader"
+      },
+      {
+        "question": "Who was the points leader in 2016?",
+        "gold": "season_leader",
+        "predicted": "season_leader"
+      },
+      {
+        "question": "Predict Norris at the 2024 Miami Grand Prix",
+        "gold": "prediction",
+        "predicted": "prediction"
+      },
+      {
+        "question": "Forecast Leclerc at the 2024 Monaco Grand Prix",
+        "gold": "prediction",
+        "predicted": "prediction"
+      },
+      {
+        "question": "Will Hamilton reach the podium at the 2024 British Grand Prix?",
+        "gold": "prediction",
+        "predicted": "clarify"
+      },
+      {
+        "question": "Podium probability for Alonso at the 2023 Bahrain Grand Prix",
+        "gold": "prediction",
+        "predicted": "prediction"
+      },
+      {
+        "question": "Chance of a podium for Verstappen at the 2024 Dutch Grand Prix",
+        "gold": "prediction",
+        "predicted": "prediction"
+      },
+      {
+        "question": "What is Hamilton\u2019s salary?",
+        "gold": "out_of_scope",
+        "predicted": "out_of_scope"
+      },
+      {
+        "question": "What is the weather tomorrow?",
+        "gold": "out_of_scope",
+        "predicted": "out_of_scope"
+      },
+      {
+        "question": "Give me a pasta recipe",
+        "gold": "out_of_scope",
+        "predicted": "clarify"
+      },
+      {
+        "question": "What is the ticket price for Monaco?",
+        "gold": "out_of_scope",
+        "predicted": "out_of_scope"
+      },
+      {
+        "question": "Who won the football match?",
+        "gold": "out_of_scope",
+        "predicted": "out_of_scope"
+      }
+    ]
+  }
+}
